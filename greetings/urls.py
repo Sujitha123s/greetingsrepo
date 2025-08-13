@@ -27,4 +27,11 @@ urlpatterns = [
 
     path("sujitha/",views.sujithaView.as_view()),
 
+     path("selfintro/",views.selfintroView.as_view()),
+
+     path("mobiles/all/",views.mobileView.as_view()),
+
+     path("mobiles/",views.mobileView.as_view()),
+
+     path("reciepie_list/all/",views.receipelistView.as_view()),
 ]
